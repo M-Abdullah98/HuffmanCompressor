@@ -31,7 +31,7 @@ A C++17 and Qt 6 lossless file compression tool built around Huffman coding, a c
 |---|---|
 | ![Dashboard](screenshots/dashboard.png) | ![Compress](screenshots/compress.png) |
 
-| Code Explorer | Archive Inspector |
+| Archive Inspector | Code Explorer |
 |---|---|
 | ![Code Explorer](screenshots/code_explorer.png) | ![Archive Inspector](screenshots/archive_inspector.png) |
 
