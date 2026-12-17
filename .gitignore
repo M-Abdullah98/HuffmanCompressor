@@ -1,0 +1,20 @@
+# Build output never belongs in a source archive or a commit.
+build/
+build-*/
+shots/
+
+# Security scan outputs and IDE/OS artifacts
+strix_runs/
+.vscode/
+*.exe
+CMakeUserPresets.json
+
+# Keep demo video and PDF report; ignore redundant deliverable archives/drafts
+deliverables/*.zip
+deliverables/*.docx
+deliverables/*.pptx
+
+# Archives made while testing the window or the samples.
+*.huf
+!samples/csv.huf
+*.tmp
