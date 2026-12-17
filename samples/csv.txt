@@ -1,0 +1,26 @@
+course_code,course_title,credit_hours,instructor,semester,enrolled
+CS-250,Data Structures and Algorithms,4,Dr. Rahman,Fall 2026,58
+CS-251,Data Structures and Algorithms Lab,1,Ms. Farah,Fall 2026,58
+CS-201,Discrete Structures,3,Dr. Ahmed,Fall 2026,61
+CS-301,Design and Analysis of Algorithms,4,Dr. Ahmed,Spring 2026,54
+CS-302,Operating Systems,3,Dr. Iqbal,Spring 2026,52
+CS-303,Operating Systems Lab,1,Mr. Bilal,Spring 2026,52
+CS-311,Database Systems,3,Dr. Rahman,Spring 2026,49
+CS-312,Database Systems Lab,1,Ms. Farah,Spring 2026,49
+CS-321,Computer Networks,3,Dr. Iqbal,Fall 2026,47
+CS-322,Computer Networks Lab,1,Mr. Bilal,Fall 2026,47
+CS-331,Artificial Intelligence,3,Dr. Ahmed,Fall 2026,44
+CS-341,Software Engineering,3,Dr. Rahman,Spring 2026,45
+CS-351,Theory of Computation,3,Dr. Ahmed,Fall 2026,42
+CS-361,Computer Architecture,3,Dr. Iqbal,Spring 2026,46
+CS-401,Compiler Construction,3,Dr. Ahmed,Fall 2026,38
+CS-402,Compiler Construction Lab,1,Ms. Farah,Fall 2026,38
+CS-411,Machine Learning,3,Dr. Rahman,Fall 2026,36
+CS-421,Distributed Systems,3,Dr. Iqbal,Spring 2026,33
+CS-431,Information Security,3,Dr. Ahmed,Spring 2026,35
+CS-441,Human Computer Interaction,3,Ms. Farah,Fall 2026,31
+CS-451,Cloud Computing,3,Dr. Iqbal,Fall 2026,29
+CS-461,Digital Image Processing,3,Dr. Rahman,Spring 2026,27
+CS-471,Natural Language Processing,3,Dr. Ahmed,Fall 2026,24
+CS-481,Project I,3,Dr. Rahman,Fall 2026,58
+CS-482,Project II,3,Dr. Rahman,Spring 2026,58

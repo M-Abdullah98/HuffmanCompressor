@@ -1,0 +1,40 @@
+// A small piece of the kind of file a developer actually compresses:
+// repetitive identifiers, punctuation and indentation, but real variety.
+void MinHeap::push(HuffmanNode* node) {
+    items_.push_back({node, nextOrder_++});
+    heapifyUp(static_cast<int>(items_.size()) - 1);
+}
+
+void MinHeap::heapifyUp(int index) {
+    while (index > 0) {
+        const int parent = (index - 1) / 2;
+        if (!less(items_[index], items_[parent])) {
+            break;
+        }
+        std::swap(items_[index], items_[parent]);
+        index = parent;
+    }
+}
+
+void MinHeap::heapifyDown(int index) {
+    const int count = static_cast<int>(items_.size());
+
+    for (;;) {
+        int smallest = index;
+        const int left = 2 * index + 1;
+        const int right = 2 * index + 2;
+
+        if (left < count && less(items_[left], items_[smallest])) {
+            smallest = left;
+        }
+        if (right < count && less(items_[right], items_[smallest])) {
+            smallest = right;
+        }
+        if (smallest == index) {
+            break;
+        }
+
+        std::swap(items_[index], items_[smallest]);
+        index = smallest;
+    }
+}

@@ -1,0 +1,7 @@
+The idea behind Huffman coding is simple once you see it. Some characters in a file appear far more often than others, so giving every character the same eight bits is wasteful. Huffman's method hands the most common characters the shortest codes and pushes the rare ones further down the tree, where their longer codes cost little because they are used so seldom.
+
+In this project the program reads a file into a vector of bytes, counts how often each of the 256 possible values appears, and builds a min-heap from the characters that actually occur. Two nodes leave the heap at a time, the two least frequent, and a new parent takes their place with the sum of their counts. That repeats until one node is left. That node is the root, and its count is the length of the file.
+
+The codes come from the tree, not from a table somebody wrote down. Going left adds a zero and going right adds a one, so the path to a leaf is that character's code. Every leaf is at the end of its own path, which is why no code is the start of another one. A decoder reading a stream of bits can walk from the root and know the moment it arrives at a character.
+
+Compression only pays for itself once the file is long enough. A header of thirteen bytes plus five bytes for every distinct character does not shrink with the file, and a very short file cannot earn that back. That is not a bug and it should not be hidden; it is a property of the format, and the size report says so plainly.
